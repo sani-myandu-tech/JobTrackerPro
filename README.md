@@ -42,7 +42,7 @@ code actually did see the git history for specifics:
   unused dependency it's now actually wired up, caching the user's CV text
   (genuinely personal data) encrypted at rest
 
-Full technical writeup of what was found and fixed is in
+# Full technical writeup of what was found and fixed is in
 [ASSESSMENT_NOTES.md](ASSESSMENT_NOTES.md).
 
 ## Known limitations
