@@ -43,8 +43,8 @@
 
 | Feature | Implementation | Detail |
 |---------|---------------|--------|
-| **Native AI — CV Analyser** | GPT-4o via OpenAI API | Analyses CV vs job description; returns match score 0-100, present skills, missing skills, improvement suggestions |
-| **Native AI — Chatbot** | GPT-4o-mini via OpenAI API | In-app assistant that guides new users; animated typing indicator; conversation history; fallback rule-based engine if API unavailable |
+| **Native AI - CV Analyser** | GPT-4o via OpenAI API | Analyses CV vs job description; returns match score 0-100, present skills, missing skills, improvement suggestions |
+| **Native AI - Chatbot** | GPT-4o-mini via OpenAI API | In-app assistant that guides new users; animated typing indicator; conversation history; fallback rule-based engine if API unavailable |
 | **AI Architecture** | Clean Architecture use case pattern | `domain/usecase/UseCases.kt` → `AnalyseCvUseCase` |
 
 ---
